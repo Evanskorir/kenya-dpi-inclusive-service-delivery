@@ -1,0 +1,64 @@
+# ============================================================
+# LICENSED AND RESTRICTED MICRODATA — NEVER COMMIT
+# ============================================================
+data/raw/**
+data/restricted/**
+data/processed/**
+data/temporary/**
+
+# Retain directory placeholders
+!data/raw/.gitkeep
+!data/restricted/.gitkeep
+!data/processed/.gitkeep
+
+# Survey data formats
+*.sav
+*.zsav
+*.por
+*.dta
+*.sas7bdat
+*.xpt
+
+# Large analysis datasets
+*.parquet
+*.feather
+*.pkl
+*.pickle
+
+# Local spreadsheets containing respondent-level data
+data/**/*.xlsx
+data/**/*.xls
+data/**/*.csv
+
+# Restricted documentation downloaded with datasets
+data/documentation/**
+
+# Environment and credentials
+.env
+.env.*
+config/data_paths.yaml
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyCharm and VS Code
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Outputs that might contain respondent-level information
+outputs/respondent_level/**
+outputs/temporary/**

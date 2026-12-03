@@ -1,0 +1,12 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+statsmodels>=0.14
+scikit-learn>=1.2
+pyreadstat>=1.2
+geopandas>=0.14
+libpysal>=4.10
+adjustText>=1.2
+openpyxl>=3.1
+pypdf>=5.0
